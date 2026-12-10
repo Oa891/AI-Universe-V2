@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">AI <span>UNIVERSE</span> ✦</a>
+<nav>
+<a href="index.html">الرئيسية</a><a href="ai.html">AI</a>
+<a href="ml.html">ML</a><a href="dl.html">DL</a>
+<a href="genai.html">GenAI</a><a href="future.html">المستقبل</a>
+<a class="active" href="assistant.html">المساعد</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<span class="eyebrow">YOUR LEARNING PARTNER</span>
+<h1>AI ASSISTANT</h1>
+<p>اسأل وتعلم واختبر معلوماتك عن الهيكل التسلسلي للذكاء الاصطناعي.</p>
+</section>
+
+<h2 class="section-title">🤖 المساعد التعليمي</h2>
+<div class="chat-box">
+<div id="messages" class="messages">
+<div class="message bot">أهلاً بك! أنا مساعد AI Universe. اسألني عن الذكاء الاصطناعي أو تعلم الآلة أو التعلم العميق أو الذكاء التوليدي.</div>
+</div>
+<div class="chat-controls">
+<input id="chatInput" placeholder="اكتب سؤالك هنا..." onkeydown="if(event.key==='Enter')sendMessage()">
+<button class="primary" onclick="sendMessage()">إرسال</button>
+</div>
+<p class="small" id="chatStatus">المساعد المحلي جاهز للعمل.</p>
+</div>
+
+<h2 class="section-title">📝 اختبر معلوماتك</h2>
+<div class="quiz-box">
+<div class="progress"><div id="progressBar"></div></div>
+<p id="quizCount" class="small"></p>
+<h3 id="question"></h3>
+<div id="answers" class="answers"></div>
+<p id="feedback" class="feedback"></p>
+<button class="primary" id="nextBtn" onclick="nextQuestion()" hidden>السؤال التالي</button>
+<div id="result"></div>
+<button class="secondary" onclick="restartQuiz()">إعادة الاختبار</button>
+</div>
+</main>
+<footer>AI UNIVERSE © 2026</footer>
+<script src="script.js"></script>
+</body>
+  </html>
+  
